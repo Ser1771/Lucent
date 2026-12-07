@@ -1,10 +1,3 @@
---!nocheck
---[[
-    Lucent UI Library v1.0.0
-    Frosted liquid-glass Roblox UI library.
-    Auto-bundled from src/ via build.py — edit modules in src/ and rebuild.
-]]
-
 local __MODULES: { [string]: () -> any } = {}
 local __CACHE: { [string]: any } = {}
 
@@ -21,11 +14,6 @@ local function __require(Name: string): any
 end
 
 __MODULES["core/Services"] = function()
-    --[[
-        core/Services
-        Cloned service references and executor-environment shims.
-        Every other module pulls services from here so cloneref is applied once.
-    ]]
 
     local cloneref = (cloneref or clonereference or function(Instance)
         return Instance
