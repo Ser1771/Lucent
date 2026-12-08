@@ -1,10 +1,3 @@
---!nocheck
---[[
-    Lucent UI Library v1.0.0
-    Frosted liquid-glass Roblox UI library.
-    Auto-bundled from src/ via build.py — edit modules in src/ and rebuild.
-]]
-
 local __MODULES: { [string]: () -> any } = {}
 local __CACHE: { [string]: any } = {}
 
